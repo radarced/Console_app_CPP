@@ -1,0 +1,5 @@
+always chekc delete when creating with new
+
+keep building the hierarchy , itll just pop up more clearly the more u build;
+
+do not play around with uninit vars they crahs the whole program for n oreason;

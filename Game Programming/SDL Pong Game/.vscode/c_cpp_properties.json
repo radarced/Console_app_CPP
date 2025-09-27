@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "Linux" ,  // or "Windows" or "Mac"
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/libs/SDL2/include/SDL2"  // <-- tell it where SDL3/SDL.h lives
+            ],
+            "defines": [],
+            "compilerPath": "C:/msys64/ucrt64/bin/g++", // or wherever your compiler is
+            "cStandard": "c11",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}

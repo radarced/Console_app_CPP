@@ -1,0 +1,15 @@
+stuff i learned in this one :
+
+
+srand() ---> is a void fnc , doesnt return anything , it just sets the seed for the rand() fnc ;
+oh what is a seed?
+    seed is basically a spot to pick from since the rand() isnt truely random the seed u enter determines 
+    the randomness ; so with this in mind entering the same seed over and over would give expected values
+
+rand() generates?
+
+time() --> this returns time from 00:00 hours in seconds so we can use this as our seed as its random
+(sort of random) ; so like srand(time(NULL))
+
+...imp note i tried to read docs on time() they were talking about i didnt know 
+.. need more knowledge to be able to read docs
